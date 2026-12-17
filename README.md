@@ -1,18 +1,18 @@
 # Two-Chirality Twistor Correspondences for Einstein Geometry
 
-**Lior Isthmus**
+**This series reconstructs four-dimensional Einstein metrics locally and globally from twistor data of both chiralities.**
 
-What twistor data determine a four-dimensional Einstein metric when both chiralities of gravity interact?
+Papers 1–2 treat analytic Einstein geometry for any cosmological constant. Papers 3–4 treat smooth Lorentzian vacuum gravity at $\Lambda=0$, from local metrics that need not be analytic to smooth families of globally hyperbolic spacetimes.
 
-**Paper 1 solves the local analytic gravitational googly problem.** The solution has been formalized and machine-verified in Lean 4.
+Paper 1 solves Penrose’s gravitational googly problem in the local analytic setting. This solution has been formalized and machine-verified in Lean 4.
 
-[Paper 1 (PDF)](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/download/paper-v1.2/projective-twistor-einstein-germs-v1.2.pdf) · [Lean 4](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean) · [Proof blueprint for Theorem 9.12](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/main/BLUEPRINT-9.12.md)
+[All four papers](#the-four-paper-series) · [Paper 1 (PDF)](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/download/paper-v1.2/projective-twistor-einstein-germs-v1.2.pdf) · [Lean 4](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean) · [Proof blueprint for Theorem 9.12](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/main/BLUEPRINT-9.12.md)
 
 ---
 
 ## The Four-Paper Series
 
-Papers 1 and 3 recover local Einstein metrics from two classes on a fixed flat model. Papers 2 and 4 extend these constructions to atlases with compatible overlap data. The smooth global result concerns globally hyperbolic spacetimes.
+In both settings, two classes on a fixed flat model supply the local data. The global constructions combine these pairs into atlases with compatible comparisons on overlaps.
 
 | # | Scope | Paper & Links | Construction and result |
 | --- | --- | --- | --- |
