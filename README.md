@@ -1,18 +1,21 @@
 # Two-Chirality Twistor Correspondences for Einstein Geometry
 
-**This series reconstructs four-dimensional Einstein metrics locally and globally from twistor data of both chiralities.**
+**This four-paper series answers the central question of Penrose’s gravitational googly problem in two settings. How can twistor data encode both interacting chiralities of gravity and recover the Einstein geometry?**
 
-Papers 1–2 treat analytic Einstein geometry for any cosmological constant. Papers 3–4 treat smooth Lorentzian vacuum gravity at $\Lambda=0$, from local metrics that need not be analytic to smooth families of globally hyperbolic spacetimes.
+- **Analytic Einstein geometry (Papers 1–2).** A convergent nonlinear twistor correspondence recovers every marked local analytic Einstein germ for any cosmological constant and every Weyl type. Compatible source atlases extend the correspondence to global holomorphic spin Einstein four-manifolds.
+- **Smooth Lorentzian gravity (Papers 3–4).** Every marked smooth vacuum germ at $\Lambda=0$, including every nonanalytic germ, admits a presentation by two CR cohomology classes on a hypersurface twistor space. The correspondence extends to globally hyperbolic vacuum spacetimes and, under the stated hypotheses, to smooth families and spacetime bundles.
 
-Paper 1 solves Penrose’s gravitational googly problem in the local analytic setting. This solution has been formalized and machine-verified in Lean 4.
+In both settings, twistor data determine the geometry, and the inverse correspondence recovers the data up to the specified comparisons.
 
-[All four papers](#the-four-paper-series) · [Paper 1 (PDF)](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/download/paper-v1.2/projective-twistor-einstein-germs-v1.2.pdf) · [Lean 4](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean) · [Proof blueprint for Theorem 9.12](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/main/BLUEPRINT-9.12.md)
+**Lean 4.** The main local analytic correspondence of Paper 1, culminating in Theorem 9.12, has been formalized and machine-verified.
+
+[All four papers](#the-four-paper-series) · [Lean 4](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean) · [Proof blueprint](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/main/BLUEPRINT-9.12.md)
 
 ---
 
 ## The Four-Paper Series
 
-In both settings, two classes on a fixed flat model supply the local data. The global constructions combine these pairs into atlases with compatible comparisons on overlaps.
+The global constructions use one pair of classes per chart, together with compatible comparisons on overlaps.
 
 | # | Scope | Paper & Links | Construction and result |
 | --- | --- | --- | --- |
@@ -97,7 +100,7 @@ block-beta
 
 All four manuscripts are unrefereed preprints on classical four-dimensional gravity. For the scope of the classical wave and operator constructions, see [Paper 4, §17.2](https://github.com/lioristhmus/smooth-global-twistor-sources/blob/v1.1/paper/smooth-global-twistor-sources-en-v1.1.md?plain=1#L4490). Critical scrutiny, counterexamples, and independent verification of the manuscripts are welcome.
 
-**What Lean verifies in Paper 1.** Theorem 2.4 gives the geometric correspondence. Theorem 6.3 proves that the finite reconstructions agree at every order with the Taylor jets of a common analytic representative and that the series converge at ε = 1. Theorems 9.10–9.12 relate the geometry to independently specified operator data. A single family of comparison maps preserves the two original classes in both directions. [Guide to the correspondence](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/main/CORRESPONDENCE.md)
+**What Lean verifies in Paper 1.** Theorem 2.4 gives the geometric correspondence. Theorem 6.3 proves that the prescribed finite reconstructions agree at every order with the Taylor jets of a common analytic representative and that the series converge at ε = 1. Theorems 9.10–9.12 relate the geometry to independently specified operator data. A single family of comparison maps preserves the two original classes in both directions. [Guide to the correspondence](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/main/CORRESPONDENCE.md)
 
 The Lean proofs and blueprint refer to manuscript v1.1. The current paper (v1.2) retains the theorem and equation numbers and clarifies the hypotheses on families and both inverse comparisons. The formalization excludes the Schwarzschild application in §10 and Appendix K. It uses some auxiliary results in the specific forms needed for the main correspondence.
 
